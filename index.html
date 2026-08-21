@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weather app easy tutorials</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+    <div class="weather-container">
+
+        <h1>Weather App 🌤️</h1>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                list="citySuggestions"
+                placeholder="Enter city name"
+            >
+            <datalist id="citySuggestions"></datalist>
+
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="error"></p>
+
+        <div class="weather-card">
+
+            <h2 id="city">City</h2>
+
+            <img
+                id="weatherIcon"
+                src="https://openweathermap.org/img/wn/01d@2x.png"
+                alt="Weather Icon"
+            >
+
+            <h3 id="temperature">--°C</h3>
+
+            <p id="condition">Weather condition</p>
+
+            <div class="weather-info">
+
+                <div>
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <strong id="humidity">--%</strong>
+                </div>
+
+                <div>
+                    <span>💨</span>
+                    <p>Wind</p>
+                    <strong id="wind">-- km/h</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="./src.js"></script>
+
+</body>
+</html>
